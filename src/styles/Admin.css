@@ -1,0 +1,454 @@
+/* RESET (important to avoid extra scrollbars) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  overflow-y: auto; /* single scrollbar */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* MAIN CONTAINER */
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* LEFT SIDEBAR */
+.admin-topic-name {
+  position: sticky;
+  top: 0;
+  width: 15rem;
+  height: 100vh;
+  padding: 1rem;
+  background-color: #ffffff;
+  border-right: 1px solid #dcdcdc;
+}
+
+/* LOGO */
+.logo {
+  height: 40px;
+  width: auto;
+  margin-bottom: 1.5rem;
+}
+
+/* MENU ITEMS */
+.admin-content p {
+  margin: 0.75rem 0;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0.4rem 0.3rem;
+  border-radius: 4px;
+}
+
+.admin-content p:hover {
+  background-color: #f5f5f5;
+}
+
+.content-div {
+    display: flex;
+    align-items: center;
+}
+
+.content-div img {
+  width: 40px;
+  height: 40px;
+}
+
+/* ACTIVE / INACTIVE STATES */
+.active {
+  font-weight: bold;
+  color: #000;
+}
+
+.non-active {
+  color: #555;
+}
+
+/* VERTICAL LINE (optional – already in sidebar border) */
+.vertical-line {
+  display: none;
+}
+
+/* RIGHT CONTENT AREA */
+.admin-topic-details-scrollview {
+  flex: 1;
+  padding: 1.5rem 2rem;
+  background-color: #fafafa;
+  background-color: red;
+  width: 90vh;
+}
+
+/* CONTENT WRAPPER */
+.scrollable-section {
+  width: 80%;
+}
+
+/* PAGE TITLE */
+.admin-topic-details-scrollview h1 {
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+}
+
+/* DEMO CONTENT HEIGHT (remove later) */
+/*
+.admin-topic-details {
+  min-height: 150vh;
+}
+*/
+
+/* Search Bar Styles */
+.search-section {
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.search-form {
+    width: 100%;
+}
+
+.search-input-wrapper {
+    display: flex;
+    align-items: center;
+    background: #f5f5f5;
+    border-radius: 24px;
+    padding: 8px 16px;
+    transition: all 0.3s ease;
+}
+
+.search-input-wrapper:focus-within {
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.search-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    opacity: 0.6;
+}
+
+.search-input {
+    flex: 1;
+    border: none;
+    background: none;
+    outline: none;
+    font-size: 14px;
+    padding: 6px 0;
+}
+
+.search-input::placeholder {
+    color: #999;
+}
+
+/* Search Results Info */
+.search-results-info {
+    background: #f8f9fa;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #007bff;
+}
+
+.search-results-info p {
+    margin: 5px 0;
+    color: #495057;
+}
+
+.no-results {
+    color: #dc3545;
+    font-style: italic;
+    margin-top: 10px !important;
+}
+
+/* Loading and Error States */
+.loading, .no-posts, .error {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    font-size: 16px;
+}
+
+.error {
+    color: #dc3545;
+    background: #f8d7da;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px;
+}
+
+.search-button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.3s ease;
+    margin-left: 10px;
+}
+
+.search-button:hover {
+    background: #0056b3;
+}
+
+/* RESET (important to avoid extra scrollbars) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  overflow-y: auto; /* single scrollbar */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* MAIN CONTAINER */
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* LEFT SIDEBAR */
+.admin-topic-name {
+  position: sticky;
+  top: 0;
+  width: 15rem;
+  height: 100vh;
+  padding: 1rem;
+  background-color: #ffffff;
+  border-right: 1px solid #dcdcdc;
+}
+
+/* LOGO */
+.logo {
+  height: 40px;
+  width: auto;
+  margin-bottom: 1.5rem;
+}
+
+/* MENU ITEMS */
+.admin-content p {
+  margin: 0.75rem 0;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0.4rem 0.3rem;
+  border-radius: 4px;
+}
+
+.admin-content p:hover {
+  background-color: #f5f5f5;
+}
+
+.content-div {
+    display: flex;
+    align-items: center;
+}
+
+.content-div img {
+  width: 40px;
+  height: 40px;
+}
+
+/* ACTIVE / INACTIVE STATES */
+.active {
+  font-weight: bold;
+  color: #000;
+}
+
+.non-active {
+  color: #555;
+}
+
+/* VERTICAL LINE */
+.vertical-line {
+  width: 1px;
+  background-color: #dcdcdc;
+  height: 100vh;
+  display: block;
+}
+
+/* RIGHT CONTENT AREA */
+.admin-topic-details-scrollview {
+  flex: 1;
+  padding: 1.5rem 2rem;
+  background-color: #fafafa;
+  width: auto;
+  min-width: 600px;
+}
+
+/* CONTENT WRAPPER */
+.scrollable-section {
+  width: 100%;
+}
+
+/* Simple Blogger Sidebar */
+.simple-blogger-sidebar {
+  position: sticky;
+  top: 0;
+  width: 250px;
+  height: 100vh;
+  padding: 2rem 1.5rem;
+  background-color: #ffffff;
+  border-left: 1px solid #dcdcdc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.simple-blogger-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+}
+
+.simple-blogger-avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1.5rem;
+  border: 4px solid #f8f9fa;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.simple-blogger-name {
+  font-size: 1.4rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.simple-blogger-title {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 2rem;
+  line-height: 1.4;
+}
+
+.simple-social-icons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+  height: 40px;
+  /* background-color: red; */
+}
+
+.social-icon-link {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.social-icon-link:hover {
+  transform: translateY(-3px);
+}
+
+.social-icon {
+  width: 48px;
+  height: 48px;
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+}
+
+.social-icon:hover {
+  opacity: 1;
+}
+
+/* Search Bar Styles */
+.search-section {
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.search-form {
+    width: 100%;
+}
+
+.search-input-wrapper {
+    display: flex;
+    align-items: center;
+    background: #f5f5f5;
+    border-radius: 24px;
+    padding: 8px 16px;
+    transition: all 0.3s ease;
+}
+
+.search-input-wrapper:focus-within {
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.search-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    opacity: 0.6;
+}
+
+.search-input {
+    flex: 1;
+    border: none;
+    background: none;
+    outline: none;
+    font-size: 14px;
+    padding: 6px 0;
+}
+
+.search-input::placeholder {
+    color: #999;
+}
+
+.search-button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.3s ease;
+    margin-left: 10px;
+}
+
+.search-button:hover {
+    background: #0056b3;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .simple-blogger-sidebar {
+    width: 200px;
+  }
+  
+  .simple-blogger-avatar {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+@media (max-width: 768px) {
+  .simple-blogger-sidebar {
+    display: none;
+  }
+  
+  .admin-topic-details-scrollview {
+    min-width: auto;
+  }
+}
