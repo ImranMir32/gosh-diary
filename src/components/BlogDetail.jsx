@@ -117,7 +117,7 @@ const BlogDetail = ({ post, onClose }) => {
             <div className="author-avatar">
               <img src={admin} alt="" />
             </div>
-            <div className="author-info">
+            <div className="author-info-details">
               <h3 className="author-name">Admin</h3>
               <span className="post-time">{formatDate(post.createdAt)}</span>
             </div>

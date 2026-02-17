@@ -100,6 +100,7 @@ import React, { useContext, useEffect, useState, useMemo } from "react";
 import Post from "./Post";
 import { GlobalMethodsContext } from "../Context/GlobalMethodsContext";
 import { GlobalStateContext } from "../Context/Global_Context";
+import admin from "../assets/admin.png";
 
 const Feed = ({ searchQuery = "", onBlogClick }) => {
   const { AllPosts } = useContext(GlobalMethodsContext);
@@ -276,6 +277,7 @@ const Feed = ({ searchQuery = "", onBlogClick }) => {
               <div className="blog-card">
                 {/* Author and Date */}
                 <div className="blog-card-header">
+                  <img src={admin} alt="Admin" />
                   <div className="author-info">
                     <span className="author-name">Admin</span>
                     <span className="post-date">

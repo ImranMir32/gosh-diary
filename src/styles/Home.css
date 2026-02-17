@@ -35,14 +35,32 @@
 }
 
 .blog-card-header {
+  display: flex;
   padding: 15px 20px 0;
+}
+
+.blog-card-header img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #007bff;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
 }
 
 .author-info {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 10px;
+  /* margin-bottom: 10px; */
+}
+
+.author-info-details {
+  align-items: center;
 }
 
 .author-name {
@@ -181,8 +199,8 @@
 }
 
 .author-avatar {
-  width: 50px;
-  height: 50px;
+  width: 48px;
+  height: 48px;
   border-radius: 50%;
   background: #007bff;
   color: white;
@@ -191,6 +209,10 @@
   justify-content: center;
   font-weight: bold;
   font-size: 20px;
+}
+
+.author-avatar img {
+  border-radius: 50%;
 }
 
 .author-name {
